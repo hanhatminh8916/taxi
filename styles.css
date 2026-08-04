@@ -135,7 +135,7 @@ textarea {
 }
 
 .nav-call {
-  min-width: 142px;
+  min-width: 166px;
   padding: 0 14px;
   color: var(--ink);
   background: var(--gold);
@@ -169,11 +169,12 @@ textarea {
 .phone-flip .flip-text {
   position: relative;
   display: inline-grid;
-  width: 86px;
+  width: 106px;
   height: 1.15em;
   place-items: center;
   transform-style: preserve-3d;
   animation: flipCall 5.2s ease-in-out infinite;
+  font-variant-numeric: tabular-nums;
 }
 
 .phone-flip .flip-face {
@@ -888,13 +889,13 @@ h1 {
   }
 
   .nav-call {
-    min-width: 132px;
-    padding: 0 11px;
+    min-width: 158px;
+    padding: 0 10px;
   }
 
   .phone-flip .flip-text {
-    width: 80px;
-    font-size: 0.92rem;
+    width: 100px;
+    font-size: 0.9rem;
   }
 
   h1 {
