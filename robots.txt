@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://hanhatminh8916.github.io/taxi/sitemap.xml
+Sitemap: https://tayninhtaxi.com/sitemap.xml
